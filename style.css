@@ -163,6 +163,7 @@ body{
 .menu{
     padding: 80px;
     text-align: center;
+    background-color: black;
 }
 .menu h3{
     color: orange;
