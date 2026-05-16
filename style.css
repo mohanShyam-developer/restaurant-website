@@ -4,30 +4,47 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif,sans-serif;
 }
+html{
+    scroll-behavior: smooth;
+}
 body{
-    background-color: black;
-    color: white;
+   margin: 0;
+   padding: 0;
+   background-color: black;
+   color: white;
+   overflow-x: hidden ;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    padding: 80px;
+    gap: 30px;
+    min-height: 100vh;
     background-image:linear-gradient(
          rgba(0,0,0,0.4),
         rgba(0,0,0,0.4)
     ), url("https://t3.ftcdn.net/jpg/16/62/87/80/360_F_1662878070_67kXZKPatjN21mDXrOhrr5ubiqAPgPsk.jpg");
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: center;
-    height: 100vh;   
+    background-position: center;  
+    padding-top: 120px;
 }
 .navbar{
     display: flex;
     justify-content: space-around;
     align-items: center;
-    padding: 20px 80px; 
-     
+    padding: 10px 80px;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 .logo{
     font-size: 25px;
     color: orange;
     font-weight: bold;
-    font-style: italic;
+    font-family: 'Courier New', Courier, monospace;
     padding-right: 120px;
     cursor: pointer;
 }
@@ -41,12 +58,11 @@ body{
     color: white;
     font-size: 18px;
     font-weight: bold;
+    transition: 0.3s;
+    
 }
 .navbar-links a:hover{
     color: orange;
-    font-size: 20px;
-    font-weight: bold;
-    transform: scale(1.1);
 }
 .book-table{
     background-color: orange;
@@ -61,14 +77,6 @@ body{
 /* Hover effect */
 .book-table:hover{
     transform: scale(1.1);
-}
-
-.hero{
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    padding: 80px;
-    gap: 30px;
 }
 .hero-text{
     flex: 1;
@@ -91,12 +99,17 @@ body{
     border: none;
     cursor: pointer;
     transition: 0.3s;
+    font-weight: bold;
+    border-radius: 30px;
 }
 .hero-text button:hover{
     transform: scale(1.1);
+    box-shadow: 0px 15px 30px rgba(255,165,0,0.5);;
+
 }
 .hero-image{
     flex: 1;
+    
 
 }
 .hero-image img{
@@ -107,6 +120,7 @@ body{
     animation: rotateFood 40s linear infinite;
     border: solid;
     border-color: brown;
+    
 }
 @keyframes rotateFood{
     from{
@@ -159,6 +173,25 @@ body{
     background:#fea116;
     color:black;
     cursor:pointer;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.about-text button:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 15px 30px rgba(255,165,0,0.5);
+}
+.experience{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+.experience h3{
+    color: orange;
+}
+.experience h4{
+    margin-top: 10px;
+    font-weight: bold;
 }
 .menu{
     padding: 80px;
@@ -186,11 +219,21 @@ body{
     border-radius: 10px;
     overflow: hidden;
     flex: 1;
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-50px);
+    box-shadow:0px 55px 40px rgba(222, 175, 44, 0.5)
 }
 .card img{
     width: 100%;
     height: 250px;
     object-fit: cover;
+    transition: 0.3s;
+    
+}
+.card:hover img{
+    transform: scale(1.1);
 }
 .card h3{
     margin-top: 20px;
@@ -235,12 +278,51 @@ body{
     overflow: hidden;
 }
 .footer{
-    padding: 80px;
     background-color: rgb(22, 22, 73);
+    color: white;
+    padding: 50px 80px;
 }
-.footer p{
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-section{
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h3{
+    color: orange;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.footer-section p{
+    margin-bottom: 10px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.social-icons i{
+    font-size: 25px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons i:hover{
+    color: orange;
+    transform: scale(1.2);
+}
+
+.footer-bottom{
     text-align: center;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 30px;
-    font-weight: bold;
+    margin-top: 30px;
+    border-top: 1px solid gray;
+    padding-top: 20px;
+    font-size: 18px;
 }
